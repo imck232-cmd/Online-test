@@ -1,9 +1,9 @@
 import React, { useState, useCallback, useEffect } from 'react';
-import QuizCreator from './components/QuizCreator';
-import GeneratedQuizView from './components/GeneratedQuizView';
-import InteractiveQuiz from './components/InteractiveQuiz';
-import TeacherDashboard from './components/TeacherDashboard';
-import { generateQuiz } from './services/geminiService';
+import QuizCreator from './QuizCreator';
+import GeneratedQuizView from './GeneratedQuizView';
+import InteractiveQuiz from './InteractiveQuiz';
+import TeacherDashboard from './TeacherDashboard';
+import { generateQuiz } from './geminiService';
 import { Quiz, QuestionType, StudentSubmission } from './types';
 
 type View = 'creator' | 'quiz_view' | 'interactive_quiz' | 'dashboard';
